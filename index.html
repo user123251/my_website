@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devi Priya | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#070b1b;
+    color:white;
+}
+
+/* Navigation */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,.35);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:700;
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00e5ff;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 8%;
+}
+
+.hero-text{
+    width:55%;
+}
+
+.hero-text h3{
+    font-size:25px;
+}
+
+.hero-text h1{
+    font-size:70px;
+    color:#00e5ff;
+}
+
+.hero-text h2{
+    color:#8b5cf6;
+    margin:10px 0;
+}
+
+.hero-text p{
+    margin:25px 0;
+    line-height:1.8;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#00e5ff;
+    color:black;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    margin-right:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    box-shadow:0 0 30px cyan;
+}
+
+.btn2{
+    display:inline-block;
+    padding:15px 35px;
+    border:2px solid #00e5ff;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.btn2:hover{
+    background:#00e5ff;
+    color:black;
+}
+
+.hero-image img{
+    width:350px;
+    border-radius:50%;
+    border:6px solid cyan;
+    box-shadow:0 0 40px cyan;
+}
+
+/* Sections */
+
+section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    color:#00e5ff;
+    margin-bottom:50px;
+}
+
+/* About */
+
+.card{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:35px;
+    line-height:1.8;
+    box-shadow:0 0 20px rgba(0,255,255,.15);
+}
+
+/* Skills */
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.skill{
+    padding:30px;
+    background:#10162f;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+}
+
+.skill:hover{
+    transform:translateY(-10px);
+    background:#00e5ff;
+    color:black;
+}
+
+/* Projects */
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.project{
+    background:#10162f;
+    border-radius:20px;
+    padding:30px;
+    transition:.4s;
+}
+
+.project:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 30px cyan;
+}
+
+.project h3{
+    color:#00e5ff;
+    margin-bottom:15px;
+}
+
+/* Contact */
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* Footer */
+
+footer{
+    padding:30px;
+    text-align:center;
+    background:#05070f;
+    color:#aaa;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+}
+
+.hero-image img{
+    width:250px;
+    margin-bottom:40px;
+}
+
+.hero-text h1{
+    font-size:50px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:15px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Devi Priya</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h3>Hello 👋 I'm</h3>
+
+<h1>Devi Priya</h1>
+
+<h2>B.Tech CSE (AI & ML)</h2>
+
+<p>
+
+Passionate about Artificial Intelligence, Machine Learning,
+Python, Flutter Development and creating innovative applications.
+Currently building <b>Career Twin AI</b>, an AI-powered career guidance platform
+to help students make better career decisions.
+
+</p>
+
+<a href="#" class="btn">Download Resume</a>
+
+<a href="#contact" class="btn2">Hire Me</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://via.placeholder.com/350" alt="Profile">
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h1 class="title">About Me</h1>
+
+<div class="card">
+
+I am a third-year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning. I enjoy solving challenging problems and creating software that can positively impact people's lives.
+
+My interests include AI, Machine Learning, Flutter App Development, Python, Firebase, UI/UX Design, and Full Stack Development.
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h1 class="title">Skills</h1>
+
+<div class="skills">
+
+<div class="skill">Python</div>
+
+<div class="skill">Machine Learning</div>
+
+<div class="skill">Flutter</div>
+
+<div class="skill">Firebase</div>
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">JavaScript</div>
+
+<div class="skill">Git & GitHub</div>
+
+<div class="skill">SQL</div>
+
+<div class="skill">Java</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h1 class="title">Projects</h1>
+
+<div class="projects">
+
+<div class="project">
+
+<h3>Career Twin AI</h3>
+
+<p>
+
+AI-powered career guidance application using Flutter, Firebase,
+Machine Learning, and Generative AI.
+
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Movie Ticket Booking System</h3>
+
+<p>
+
+Python console-based application featuring ticket booking,
+seat allocation, and cancellation.
+
+</p>
+
+</div>
+
+<div class="project">
+
+<h3>Student Management System</h3>
+
+<p>
+
+A CRUD-based application developed using Python for efficient student record management.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h1 class="title">Contact</h1>
+
+<div class="card contact">
+
+<p>📧 yourmail@gmail.com</p>
+
+<p>📱 +91 XXXXXXXXXX</p>
+
+<p>💻 github.com/yourgithub</p>
+
+<p>🔗 linkedin.com/in/yourlinkedin</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Devi Priya | AI & ML Portfolio
+
+</footer>
+
+</body>
+</html>
